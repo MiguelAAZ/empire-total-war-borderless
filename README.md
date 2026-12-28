@@ -72,6 +72,10 @@ py borderless_etw.py --status
 - **White title bar appears after switching resolution in-game:** press `Ctrl+Shift+B` (or let `--watch` detect and re-apply it automatically).
 - **Revert everything:** close the game, run `py borderless_etw.py --restore-prefs`, and delete this folder.
 
+## Credits
+
+Built in collaboration with **Google Antigravity**.
+
 ## License
 
 Released under the [MIT License](LICENSE).
